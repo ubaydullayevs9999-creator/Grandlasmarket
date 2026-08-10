@@ -1,0 +1,253 @@
+// Barcha statik ma'lumotlar shu yerda. Rasm yo'llarini public/images/ ga mos ravishda o'zgartiring.
+// titleUz/titleEn, textUz/textEn kabi maydonlar til almashtirish uchun ishlatiladi (LanguageContext -> tr()).
+
+export const categories = [
+  { id: 1, title: "Доска", titleUz: "Doska (taxta)", titleEn: "Boards", price: "от 13 500 ₽", image: "/images/gallery/image 1.svg", slug: "doska" },
+  { id: 2, title: "Брус", titleUz: "Brus", titleEn: "Timber Beams", price: "от 18 500 ₽", image: "/images/gallery/image 1 (1).svg", slug: "brus" },
+  { id: 3, title: "Брусок", titleUz: "Bruso'k", titleEn: "Battens", price: "от 75 ₽", image: "/images/gallery/image 1 (2).svg", slug: "brusok" },
+  { id: 4, title: "Блокхаус", titleUz: "Blokxaus", titleEn: "Block House", price: "от 700 ₽", image: "/images/gallery/image 2.svg", slug: "blockhouse" },
+  { id: 5, title: "Вагонка", titleUz: "Vagonka", titleEn: "Wall Panelling", price: "от 450 ₽", image: "/images/gallery/image 2 (1).svg", slug: "vagonka" },
+  { id: 6, title: "Имитация бруса", titleUz: "Brus imitatsiyasi", titleEn: "Timber Imitation", price: "от 550 ₽", image: "/images/gallery/image 2 (2).svg", slug: "imitaciya-brusa" },
+  { id: 7, title: "Половая доска", titleUz: "Pol taxtasi", titleEn: "Floorboards", price: "от 700 ₽", image: "/images/gallery/image 3.svg", slug: "polovaya-doska" },
+  { id: 8, title: "Клееный пиломатериал", titleUz: "Elimlangan pilomaterial", titleEn: "Glued Timber", price: "от 55 000 ₽", image: "/images/gallery/image 3 (1).svg", slug: "kleenyi" },
+  { id: 9, title: "Фанера", titleUz: "Faner", titleEn: "Plywood", price: "от 500 ₽", image: "/images/gallery/image 3 (2).svg", slug: "fanera" },
+  { id: 10, title: "Погонаж", titleUz: "Pogonaj", titleEn: "Moulding", price: "от 8 ₽", image: "/images/gallery/image 4.svg", slug: "pogonazh" },
+  { id: 11, title: "Лиственница", titleUz: "Listvenitsa", titleEn: "Larch", price: "от 680 ₽", image: "/images/gallery/image 4 (1).svg", slug: "listvennica" },
+  { id: 12, title: "Стройматериалы", titleUz: "Qurilish materiallari", titleEn: "Building Materials", price: "от 60 ₽", image: "/images/gallery/image 4 (2).svg", slug: "stroymaterialy" },
+];
+
+export const products = [
+  {
+    id: 1,
+    title: "Строганая сухая доска",
+    titleUz: "Randalangan quruq taxta",
+    titleEn: "Planed Dry Board",
+    size: "50x150x6000 (45x140x6000)",
+    image: "/images/gallery/image 2 (2).svg",
+    price: 17500,
+    oldPrice: 25000,
+    badges: [{ text: "АКЦИЯ", textUz: "AKSIYA", textEn: "SALE", type: "outline" }, { text: "-30%", textUz: "-30%", textEn: "-30%", type: "solid" }],
+  },
+  {
+    id: 2,
+    title: "Брусок строганый",
+    titleUz: "Randalangan bruso'k",
+    titleEn: "Planed Batten",
+    size: "50x50x3000",
+    image: "/images/gallery/image 3.svg",
+    price: 21500,
+    oldPrice: null,
+    badges: [{ text: "НОВИНКА", textUz: "YANGI", textEn: "NEW", type: "outline" }, { text: "ХИТ", textUz: "XIT", textEn: "HIT", type: "outline" }],
+  },
+  {
+    id: 3,
+    title: "Доска обрезная",
+    titleUz: "Kesilgan taxta",
+    titleEn: "Edged Board",
+    size: "25x150x6000",
+    image: "/images/gallery/image 3 (1).svg",
+    price: 13500,
+    oldPrice: null,
+    badges: [{ text: "ХИТ", textUz: "XIT", textEn: "HIT", type: "outline" }],
+  },
+  {
+    id: 4,
+    title: "Брус профилированный",
+    titleUz: "Profilli brus",
+    titleEn: "Profiled Timber",
+    size: "100x150x6000",
+    image: "/images/gallery/image 3 (2).svg",
+    price: 32000,
+    oldPrice: 36000,
+    badges: [{ text: "-15%", textUz: "-15%", textEn: "-15%", type: "solid" }],
+  },
+];
+
+// To'liq katalog uchun mahsulotlar ro'yxati (kategoriya bo'yicha filtrlash uchun categorySlug qo'shildi)
+export const catalogProducts = [
+  { id: 101, categorySlug: "doska", title: "Доска обрезная", titleUz: "Kesilgan taxta", titleEn: "Edged Board", size: "25x100x6000", wood: "Сосна", woodUz: "Qarag'ay", woodEn: "Pine", image: "/images/gallery/image 4.svg", price: 13500, oldPrice: null, unit: "м³", badges: [{ text: "ХИТ", textUz: "XIT", textEn: "HIT", type: "outline" }] },
+  { id: 102, categorySlug: "doska", title: "Доска строганая сухая", titleUz: "Randalangan quruq taxta", titleEn: "Planed Dry Board", size: "50x150x6000", wood: "Сосна", woodUz: "Qarag'ay", woodEn: "Pine", image: "/images/gallery/image 4 (1).svg", price: 17500, oldPrice: 25000, unit: "м³", badges: [{ text: "-30%", textUz: "-30%", textEn: "-30%", type: "solid" }] },
+  { id: 103, categorySlug: "doska", title: "Доска необрезная", titleUz: "Kesilmagan taxta", titleEn: "Unedged Board", size: "25x150x6000", wood: "Ель", woodUz: "Yel", woodEn: "Spruce", image: "/images/gallery/image 4 (2).svg", price: 11200, oldPrice: null, unit: "м³", badges: [] },
+  { id: 104, categorySlug: "brus", title: "Брус обрезной", titleUz: "Kesilgan brus", titleEn: "Edged Timber", size: "100x100x6000", wood: "Сосна", woodUz: "Qarag'ay", woodEn: "Pine", image: "/images/gallery/image 5.svg", price: 18500, oldPrice: null, unit: "м³", badges: [{ text: "НОВИНКА", textUz: "YANGI", textEn: "NEW", type: "outline" }] },
+  { id: 105, categorySlug: "brus", title: "Брус профилированный", titleUz: "Profilli brus", titleEn: "Profiled Timber", size: "150x150x6000", wood: "Сосна", woodUz: "Qarag'ay", woodEn: "Pine", image: "/images/gallery/image 5 (1).svg", price: 32000, oldPrice: 36000, unit: "м³", badges: [{ text: "-15%", textUz: "-15%", textEn: "-15%", type: "solid" }] },
+  { id: 106, categorySlug: "brusok", title: "Брусок строганый", titleUz: "Randalangan bruso'k", titleEn: "Planed Batten", size: "50x50x3000", wood: "Сосна", woodUz: "Qarag'ay", woodEn: "Pine", image: "/images/gallery/image 6.svg", price: 75, oldPrice: null, unit: "шт", badges: [{ text: "ХИТ", textUz: "XIT", textEn: "HIT", type: "outline" }] },
+  { id: 107, categorySlug: "brusok", title: "Брусок обрезной", titleUz: "Kesilgan bruso'k", titleEn: "Edged Batten", size: "40x40x3000", wood: "Ель", woodUz: "Yel", woodEn: "Spruce", image: "/images/gallery/image 5 (1).svg", price: 58, oldPrice: null, unit: "шт", badges: [] },
+  { id: 108, categorySlug: "blockhouse", title: "Блок-хаус классик", titleUz: "Blokxaus klassik", titleEn: "Block House Classic", size: "36x185x6000", wood: "Сосна", woodUz: "Qarag'ay", woodEn: "Pine", image: "/images/gallery/image 6.svg", price: 700, oldPrice: null, unit: "шт", badges: [] },
+  { id: 109, categorySlug: "vagonka", title: "Вагонка штиль", titleUz: "Vagonka shtil", titleEn: "Wall Panel Style", size: "12.5x96x3000", wood: "Сосна", woodUz: "Qarag'ay", woodEn: "Pine", image: "/images/gallery/image 1.svg", price: 450, oldPrice: null, unit: "шт", badges: [] },
+  { id: 110, categorySlug: "vagonka", title: "Вагонка люкс", titleUz: "Vagonka lyuks", titleEn: "Wall Panel Luxe", size: "12.5x96x3000", wood: "Липа", woodUz: "Jo'ka", woodEn: "Linden", image: "/images/gallery/image 1 (1).svg", price: 690, oldPrice: null, unit: "шт", badges: [{ text: "НОВИНКА", textUz: "YANGI", textEn: "NEW", type: "outline" }] },
+  { id: 111, categorySlug: "imitaciya-brusa", title: "Имитация бруса", titleUz: "Brus imitatsiyasi", titleEn: "Timber Imitation", size: "20x140x6000", wood: "Сосна", woodUz: "Qarag'ay", woodEn: "Pine", image: "/images/gallery/image 1 (2).svg", price: 550, oldPrice: null, unit: "шт", badges: [] },
+  { id: 112, categorySlug: "polovaya-doska", title: "Половая доска", titleUz: "Pol taxtasi", titleEn: "Floorboard", size: "36x135x6000", wood: "Сосна", woodUz: "Qarag'ay", woodEn: "Pine", image: "/images/gallery/image 2.svg", price: 700, oldPrice: null, unit: "шт", badges: [] },
+  { id: 113, categorySlug: "kleenyi", title: "Клееный брус", titleUz: "Elimlangan brus", titleEn: "Glued Timber", size: "200x200x6000", wood: "Сосна", woodUz: "Qarag'ay", woodEn: "Pine", image: "/images/gallery/image 2 (1).svg", price: 55000, oldPrice: null, unit: "м³", badges: [{ text: "ХИТ", textUz: "XIT", textEn: "HIT", type: "outline" }] },
+  { id: 114, categorySlug: "fanera", title: "Фанера ФК", titleUz: "Faner FK", titleEn: "Plywood FK", size: "1525x1525x18", wood: "Береза", woodUz: "Qayin", woodEn: "Birch", image: "/images/gallery/image 2 (2).svg", price: 2500, oldPrice: null, unit: "лист", badges: [] },
+  { id: 115, categorySlug: "pogonazh", title: "Наличник", titleUz: "Nalichnik", titleEn: "Trim", size: "70x2200", wood: "Сосна", woodUz: "Qarag'ay", woodEn: "Pine", image: "/images/gallery/image 3.svg", price: 180, oldPrice: null, unit: "шт", badges: [] },
+  { id: 116, categorySlug: "listvennica", title: "Доска лиственница", titleUz: "Listvenitsa taxtasi", titleEn: "Larch Board", size: "45x140x6000", wood: "Лиственница", woodUz: "Listvenitsa", woodEn: "Larch", image: "/images/gallery/image 3 (1).svg", price: 680, oldPrice: null, unit: "шт", badges: [] },
+];
+
+export const woodTypes = ["Сосна", "Ель", "Береза", "Липа", "Лиственница"];
+export const woodTypesUz = ["Qarag'ay", "Yel", "Qayin", "Jo'ka", "Listvenitsa"];
+export const woodTypesEn = ["Pine", "Spruce", "Birch", "Linden", "Larch"];
+
+export const whyUs = [
+  {
+    title: "На рынке с 2010 года",
+    titleUz: "2010-yildan bozorda",
+    titleEn: "On the Market Since 2010",
+    text: "Более 13 лет успешной работы и сотни довольных заказчиков",
+    textUz: "13 yildan ortiq muvaffaqiyatli ish va yuzlab mamnun mijozlar",
+    textEn: "Over 13 years of successful work and hundreds of satisfied customers",
+    icon: "handshake",
+  },
+  {
+    title: "Удобные способы оплаты",
+    titleUz: "Qulay to'lov usullari",
+    titleEn: "Convenient Payment Methods",
+    text: "Возможность оплаты товара наличным и по безналичному расчету",
+    textUz: "Naqd va naqdsiz hisob-kitob orqali to'lov imkoniyati",
+    textEn: "Ability to pay in cash or by bank transfer",
+    icon: "wallet",
+  },
+  {
+    title: "Широкий ассортимент",
+    titleUz: "Keng assortiment",
+    titleEn: "Wide Range",
+    text: "Полный набор всех возможных изделий из натурального дерева",
+    textUz: "Tabiiy yog'ochdan tayyorlangan barcha mahsulotlarning to'liq to'plami",
+    textEn: "A complete range of natural wood products",
+    icon: "layers",
+  },
+  {
+    title: "Свой автопарк",
+    titleUz: "O'z avtoparki",
+    titleEn: "Own Fleet",
+    text: "Приобретая пиломатериал у нас, не стоит волноваться о его перевозке",
+    textUz: "Bizdan pilomaterial xarid qilganingizda, uni tashish haqida xavotir olmang",
+    textEn: "When buying lumber from us, don't worry about transportation",
+    icon: "truck",
+  },
+  {
+    title: "Гибкая система скидок",
+    titleUz: "Moslashuvchan chegirmalar tizimi",
+    titleEn: "Flexible Discount System",
+    text: "Позволяет нашим клиентам экономить значительные суммы",
+    textUz: "Mijozlarimizga katta miqdorda tejash imkonini beradi",
+    textEn: "Allows our customers to save significant amounts",
+    icon: "percent",
+  },
+  {
+    title: "Собственный склад",
+    titleUz: "Shaxsiy ombor",
+    titleEn: "Own Warehouse",
+    text: "Площадь 3000 м² позволяет держать в наличии огромный ассортимент",
+    textUz: "3000 m² maydon katta assortimentni saqlash imkonini beradi",
+    textEn: "3000 m² area allows us to keep a huge range in stock",
+    icon: "warehouse",
+  },
+];
+
+export const steps = [
+  { num: "01", title: "Оставляете заявку на сайте или по телефону", titleUz: "Saytda yoki telefon orqali buyurtma qoldirasiz", titleEn: "Leave a request on the site or by phone", icon: "headset" },
+  { num: "02", title: "Согласовываем Ваш заказ и уточняем детали", titleUz: "Buyurtmangizni kelishib, tafsilotlarni aniqlaymiz", titleEn: "We confirm your order and clarify details", icon: "clipboard" },
+  { num: "03", title: "Оплачиваете заказ любым удобным способом", titleUz: "Buyurtmani istalgan qulay usulda to'laysiz", titleEn: "You pay for the order in any convenient way", icon: "wallet" },
+  { num: "04", title: "Мы формируем Ваш заказ на складе", titleUz: "Biz buyurtmangizni omborda shakllantiramiz", titleEn: "We prepare your order at the warehouse", icon: "users" },
+  { num: "05", title: "Оперативно доставляем Ваш заказ", titleUz: "Buyurtmangizni tezkor yetkazib beramiz", titleEn: "We promptly deliver your order", icon: "truck" },
+];
+
+export const reviews = [
+  {
+    id: 1,
+    name: "Мария Петрова",
+    date: "06 марта 2023",
+    avatar: "/images/pages/avatar-01.svg",
+    likes: 7,
+    dislikes: 0,
+    text: "Недавно с мужем потребовалось приобрести пиломатериалы для обустройки дома. Давно искали подходящие сайты и магазины и вот наконец-то наткнулись на ГрандЛесМаркет. Заказали материал и были приятно удивлены качеством, теперь после успешно сделанного ремонта наш домик стоит как новенький.",
+    textUz: "Yaqinda er bilan uyni jihozlash uchun pilomaterial sotib olishga to'g'ri keldi. Uzoq vaqt mos sayt va do'konlarni qidirdik va nihoyat GrandLesMarket'ni topdik. Materialni buyurtma qildik va sifatidan yoqimli hayratda qoldik, endi muvaffaqiyatli ta'mirdan so'ng uyimiz yangidek turibdi.",
+    textEn: "My husband and I recently needed to buy lumber to furnish our house. We searched for a suitable site for a long time and finally found GrandLesMarket. We ordered the material and were pleasantly surprised by the quality — after a successful renovation, our house looks brand new.",
+  },
+  {
+    id: 2,
+    name: "Дмитрий Иванов",
+    date: "03 марта 2023",
+    avatar: "/images/pages/avatar-02.svg",
+    likes: 5,
+    dislikes: 0,
+    text: "Брал блокхаус для отделки дома, как раз была хорошая скидка. Теперь дом стоит красивый, у меня из бруса, но со временем краска выгорела, постоянно красить тоже не хочется. Крепится на кляймеры, самому все сделать не сложно. Материал качественный, хорошо просушен, за сезон не повело.",
+    textUz: "Uyni bezash uchun blokxaus oldim, aynan yaxshi chegirma bor edi. Endi uy chiroyli turibdi, o'zim bilan hammasini qilish qiyin emas. Material sifatli, yaxshi quritilgan, mavsum davomida egilib qolmadi.",
+    textEn: "I bought block house siding for my home, there was a great discount at the time. Now the house looks beautiful. It's easy to install yourself. The material is high quality, well-dried, and didn't warp over the season.",
+  },
+  {
+    id: 3,
+    name: "Анна Соколова",
+    date: "28 февраля 2023",
+    avatar: "/images/pages/avatar-03.svg",
+    likes: 4,
+    dislikes: 0,
+    text: "Заказывала вагонку для отделки бани. Менеджер помог подобрать нужный объём, доставили точно в срок. Качество древесины отличное, сухая, без трещин. Обязательно обращусь ещё раз.",
+    textUz: "Hammom uchun vagonka buyurtma qildim. Menejer kerakli hajmni tanlashda yordam berdi, o'z vaqtida yetkazib berishdi. Yog'och sifati a'lo, quruq, yorilishlarsiz. Albatta yana murojaat qilaman.",
+    textEn: "I ordered wall panelling for my sauna. The manager helped me choose the right amount, and it was delivered right on time. The wood quality is excellent — dry, no cracks. I will definitely order again.",
+  },
+  {
+    id: 4,
+    name: "Сергей Волков",
+    date: "15 февраля 2023",
+    avatar: "/images/pages/avatar-01.svg",
+    likes: 3,
+    dislikes: 1,
+    text: "Хороший ассортимент, цены адекватные. Доска обрезная пришла ровная, без брака. Единственное — ждал доставку на день дольше, чем обещали, но менеджер предупредил заранее.",
+    textUz: "Yaxshi assortiment, narxlar mos. Kesilgan taxta tekis, nuqsonsiz kelди. Faqat yetkazib berishni va'da qilingandan bir kun ko'p kutdim, lekin menejer oldindan ogohlantirdi.",
+    textEn: "Good range, fair prices. The edged board arrived straight, no defects. The only issue — delivery was a day later than promised, but the manager warned me in advance.",
+  },
+];
+
+export const newsArticles = [
+  {
+    id: 1,
+    title: "Как выбрать пиломатериал для строительства бани",
+    titleUz: "Hammom qurish uchun pilomaterialni qanday tanlash kerak",
+    titleEn: "How to Choose Lumber for Sauna Construction",
+    date: "12 мая 2023",
+    image: "/images/pages/news-01.svg",
+    excerpt: "Разбираем, какая древесина подходит для парной, предбанника и наружной отделки — на что обратить внимание при выборе.",
+    excerptUz: "Bug'xona, kirish xonasi va tashqi bezak uchun qaysi yog'och mos kelishini ko'rib chiqamiz — tanlashda nimaga e'tibor berish kerak.",
+    excerptEn: "We look at which wood is suitable for the steam room, entrance hall and exterior finishing — what to pay attention to when choosing.",
+  },
+  {
+    id: 2,
+    title: "Влажность древесины: почему это важно",
+    titleUz: "Yog'och namligi: nega bu muhim",
+    titleEn: "Wood Moisture: Why It Matters",
+    date: "28 апреля 2023",
+    image: "/images/pages/news-02.svg",
+    excerpt: "Рассказываем, как влажность влияет на прочность и срок службы пиломатериала, и как её правильно проверить перед покупкой.",
+    excerptUz: "Namlik pilomaterialning mustahkamligi va xizmat muddatiga qanday ta'sir qilishi va uni sotib olishdan oldin qanday tekshirish kerakligini aytamiz.",
+    excerptEn: "We explain how moisture affects the strength and lifespan of lumber, and how to properly check it before buying.",
+  },
+  {
+    id: 3,
+    title: "Блокхаус или вагонка: что выбрать для фасада",
+    titleUz: "Blokxaus yoki vagonka: fasad uchun nimani tanlash kerak",
+    titleEn: "Block House or Wall Panelling: What to Choose for a Facade",
+    date: "10 апреля 2023",
+    image: "/images/pages/news-03.svg",
+    excerpt: "Сравниваем два популярных материала для наружной отделки — по внешнему виду, стоимости и долговечности.",
+    excerptUz: "Tashqi bezak uchun ikkita mashhur materialni ko'rinishi, narxi va bardoshliligi bo'yicha solishtiramiz.",
+    excerptEn: "We compare two popular exterior finishing materials — by appearance, cost, and durability.",
+  },
+  {
+    id: 4,
+    title: "Открытие нового склада в Химках",
+    titleUz: "Ximkida yangi ombor ochilishi",
+    titleEn: "Opening of a New Warehouse in Khimki",
+    date: "2 апреля 2023",
+    image: "/images/pages/news-04.svg",
+    excerpt: "Расширяем складские площади до 3000 м² — теперь ещё больше пиломатериала в наличии и быстрее отгрузка заказов.",
+    excerptUz: "Ombor maydonini 3000 m² gacha kengaytirmoqdamiz — endi yanada ko'proq pilomaterial mavjud va buyurtmalar tezroq jo'natiladi.",
+    excerptEn: "We are expanding our warehouse space to 3000 m² — now with even more lumber in stock and faster order shipping.",
+  },
+];
+
+export const footerLinks = {
+  catalog: ["Доска", "Брус", "Брусок", "Блокхаус", "Вагонка", "Имтиация бруса", "Половая доска", "Клееный пиломатериал", "Фанера", "Погонаж", "Лиственница", "Стройматериалы"],
+  buyer: ["Доставка", "Оплата", "Гарантии качества", "Прайс-лист", "Акции", "Калькулятор"],
+  company: ["О компании", "Производство", "Новости", "Статьи", "Отзывы", "Контакты"],
+};
