@@ -121,7 +121,7 @@ export default function Calculator() {
           <div className="mt-6 flex flex-wrap items-center justify-between gap-4 rounded-card bg-primary px-6 py-5">
             <div className="text-white">
               <span className="text-sm opacity-90">{t("calcCost")} </span>
-              <span className="text-xl font-extrabold">{total.toLocaleString("ru-RU")} ₽</span>
+              <span className="whitespace-nowrap text-xl font-extrabold">{total.toLocaleString("ru-RU")} ₽</span>
             </div>
             <button onClick={handleOrder} className="rounded-full bg-white px-6 py-3 text-xs font-bold uppercase tracking-wide text-ink transition hover:bg-ink hover:text-white">
               {t("goToCart")}

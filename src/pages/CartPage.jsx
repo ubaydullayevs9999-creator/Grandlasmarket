@@ -72,7 +72,7 @@ export default function CartPage() {
               </div>
 
               <div className="w-28 shrink-0 text-right font-extrabold text-ink">
-                {(item.price * item.qty).toLocaleString("ru-RU")} ₽
+                <span className="whitespace-nowrap">{(item.price * item.qty).toLocaleString("ru-RU")} ₽</span>
               </div>
 
               <button
@@ -94,7 +94,7 @@ export default function CartPage() {
           </div>
           <div className="mt-2 flex items-center justify-between text-lg font-extrabold text-ink">
             <span>{t("sum")}</span>
-            <span>{cartTotal.toLocaleString("ru-RU")} ₽</span>
+            <span className="whitespace-nowrap">{cartTotal.toLocaleString("ru-RU")} ₽</span>
           </div>
           <button
             onClick={() => navigate("/checkout")}

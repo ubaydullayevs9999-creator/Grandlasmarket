@@ -119,7 +119,7 @@ export default function CheckoutPage() {
                     {t(d.labelKey)}
                   </span>
                   <span className="font-semibold text-ink/70">
-                    {d.price ? `${d.price.toLocaleString("ru-RU")} ₽` : t("freeDelivery")}
+                    <span className="whitespace-nowrap">{d.price ? `${d.price.toLocaleString("ru-RU")} ₽` : t("freeDelivery")}</span>
                   </span>
                 </label>
               ))}
@@ -177,18 +177,18 @@ export default function CheckoutPage() {
               <div key={item.id} className="flex justify-between text-sm text-ink/70">
                 <span className="pr-2">{item.title} × {item.qty}</span>
                 <span className="shrink-0 font-semibold text-ink">
-                  {(item.price * item.qty).toLocaleString("ru-RU")} ₽
+                  <span className="whitespace-nowrap">{(item.price * item.qty).toLocaleString("ru-RU")} ₽</span>
                 </span>
               </div>
             ))}
           </div>
           <div className="mt-4 flex justify-between border-t border-gray-200 pt-4 text-sm text-ink/60">
             <span>{t("deliveryLabel")}</span>
-            <span>{deliveryPrice ? `${deliveryPrice.toLocaleString("ru-RU")} ₽` : t("freeDelivery")}</span>
+            <span className="whitespace-nowrap">{deliveryPrice ? `${deliveryPrice.toLocaleString("ru-RU")} ₽` : t("freeDelivery")}</span>
           </div>
           <div className="mt-2 flex justify-between text-lg font-extrabold text-ink">
             <span>{t("total")}</span>
-            <span>{total.toLocaleString("ru-RU")} ₽</span>
+            <span className="whitespace-nowrap">{total.toLocaleString("ru-RU")} ₽</span>
           </div>
           <button
             type="submit"

@@ -41,11 +41,11 @@ export default function CatalogProductCard({ product }) {
 
       <div className="mt-3 flex items-center gap-2">
         <span className="text-lg font-extrabold text-ink">
-          {product.price.toLocaleString("ru-RU")} ₽
+          <span className="whitespace-nowrap">{product.price.toLocaleString("ru-RU")} ₽</span>
         </span>
         {product.oldPrice && (
           <span className="text-xs text-ink/30 line-through">
-            {product.oldPrice.toLocaleString("ru-RU")} ₽
+            <span className="whitespace-nowrap">{product.oldPrice.toLocaleString("ru-RU")} ₽</span>
           </span>
         )}
         <span className="text-xs text-ink/40">/ {product.unit}</span>

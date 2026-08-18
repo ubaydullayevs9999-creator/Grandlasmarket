@@ -52,7 +52,7 @@ export default function ProductCard({ product }) {
           </div>
         </div>
 
-        <div className="mt-4 flex items-center gap-3">
+        <div className="mt-4 flex flex-wrap items-center gap-3">
           <span className="text-sm text-ink/60">{t("priceFor")}</span>
           <div className="flex overflow-hidden rounded-full border border-gray-200 text-xs font-semibold">
             <button
@@ -68,11 +68,11 @@ export default function ProductCard({ product }) {
               {t("pcs")}
             </button>
           </div>
-          <span className="text-xl font-extrabold text-ink">
+          <span className="whitespace-nowrap text-xl font-extrabold text-ink">
             {(product.price * qty).toLocaleString("ru-RU")} ₽
           </span>
           {product.oldPrice && (
-            <span className="text-sm text-ink/30 line-through">
+            <span className="whitespace-nowrap text-sm text-ink/30 line-through">
               {product.oldPrice.toLocaleString("ru-RU")} ₽
             </span>
           )}
